@@ -8,11 +8,13 @@ import { Stats } from '@/components/sections/Stats';
 import { Testimonials } from '@/components/sections/Testimonials';
 import { Gallery } from '@/components/sections/Gallery';
 import { Contact } from '@/components/sections/Contact';
+import { WhatsAppButton } from '@/components/layout/WhatsAppButton';
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       <Navbar />
+      <WhatsAppButton />
       <main className="flex-grow">
         <Hero />
         <About />
