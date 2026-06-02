@@ -10,10 +10,12 @@ import { Gallery } from '@/components/sections/Gallery';
 import { Contact } from '@/components/sections/Contact';
 import { WhatsAppButton } from '@/components/layout/WhatsAppButton';
 import { MobileCallBanner } from '@/components/layout/MobileCallBanner';
+import { CursorBubble } from '@/components/layout/CursorBubble';
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
+      <CursorBubble />
       <Navbar />
       <WhatsAppButton />
       <MobileCallBanner />
