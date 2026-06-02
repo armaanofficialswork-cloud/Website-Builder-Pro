@@ -1,0 +1,42 @@
+Build a professional, modern, and visually stunning website for Unique Tutorials — an educational coaching centre based in Delhi. The website must include a mouse drag / parallax mouse-movement animation throughout.
+
+BUSINESS DETAILS TO USE:
+
+Name: Unique Tutorials
+Tagline: "Excellence in Education for Classes IX–XII"
+Rating: 4.9 ⭐ (38 Google Reviews)
+Address: B-2, 80, West, Above Mangla Electronics, Opp. Chaayos, Janakpuri, Delhi – 110058
+Phone: 083682 09926
+Classes: IX, X, XI, XII — All Subjects Available
+Hours: Monday–Saturday: 11 AM – 8 PM | Sunday: Closed
+
+
+PAGES & SECTIONS TO BUILD:
+
+Hero Section — Full-screen hero with animated headline, a CTA button ("Enroll Now" + "Call Us"), floating geometric shapes that react to mouse movement (drag/parallax). Background: deep navy-to-purple gradient with subtle particle or bokeh effect.
+About Us — Short intro about the centre, founding philosophy, focus on board exam excellence. Include a trust badge row: "4.9 ★ Google Rating | 38 Reviews | Est. in Janakpuri, Delhi".
+Courses / Subjects — Card grid showing subject offerings for Class IX–XII (Maths, Science, Physics, Chemistry, Biology, English, Social Science, Commerce subjects). Each card has a hover lift effect.
+Why Choose Us — 4–6 icon-based feature blocks: Small Batches, Experienced Faculty, Doubt Sessions, Study Material Provided, Regular Tests, Board Exam Focus.
+Testimonials — Auto-scrolling carousel with student/parent review cards. Use the 4.9 Google rating prominently.
+Gallery / Classroom — A lightbox-style photo grid section (use placeholder images with education theme).
+Contact Section — Embedded Google Map for Janakpuri address, contact form (Name, Class, Subject, Phone), phone number, and hours table.
+Footer — Logo, quick links, social icons, address, copyright.
+
+
+DESIGN STYLE:
+
+Color palette: Deep Navy (#0A1628), Gold/Amber (#F5A623), White, soft Purple accent
+Font: "Poppins" for headings, "Inter" for body
+Style: Premium, clean, academic-professional — think a top-tier coaching brand
+Fully responsive (mobile, tablet, desktop)
+
+
+ANIMATIONS REQUIRED:
+
+🖱️ Mouse drag parallax — floating elements in hero and about sections shift subtly as the user moves/drags their mouse (use mousemove event with transform: translate() depth layers)
+Scroll-triggered fade-ins for each section (Intersection Observer)
+Smooth hover states on cards and buttons
+Counter animation for stats (e.g., "4.9 Rating", "38 Reviews", "4 Classes")
+
+
+TECH STACK: Plain HTML + CSS + Vanilla JavaScript (single file if possible, or organized 3-file structure). No frameworks required unless you use Tailwind CSS for utility classes.

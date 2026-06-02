@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "6NGLoIqNnY8IIEQDGzmfy"
+uri = "file://artifacts/unique-tutorials/public/gallery/study-1.png"
+type = "image"
+title = "Students studying in modern classroom"
+
+[[generated]]
+id = "hIpHLvbv1_I-j6DqBKWUm"
+uri = "file://artifacts/unique-tutorials/public/gallery/study-2.png"
+type = "image"
+title = "Teacher explaining on whiteboard"
+
+[[generated]]
+id = "ZRF5g8rRk60VCorfzsEwG"
+uri = "file://artifacts/unique-tutorials/public/gallery/study-3.png"
+type = "image"
+title = "Students group discussion"
+
+[[generated]]
+id = "cF4ci1-_nnuqOxGuDeI28"
+uri = "file://artifacts/unique-tutorials/public/gallery/study-4.png"
+type = "image"
+title = "Student taking notes during lecture"
+
+[[generated]]
+id = "btvshNivOEUSFjG86NFf4"
+uri = "file://artifacts/unique-tutorials/public/gallery/study-5.png"
+type = "image"
+title = "Coaching center classroom interior"
+
+[[generated]]
+id = "P3skLmNGZvx1KVqz1hmAz"
+uri = "file://artifacts/unique-tutorials/public/gallery/study-6.png"
+type = "image"
+title = "Student solving physics problem"
