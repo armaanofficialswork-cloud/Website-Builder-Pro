@@ -87,8 +87,12 @@ export function Footer() {
           
         </div>
         
-        <div className="pt-8 border-t border-border/50 text-center text-sm text-muted-foreground">
+        <div className="pt-8 border-t border-border/50 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-muted-foreground">
           <p>&copy; {new Date().getFullYear()} Unique Tutorials. All rights reserved.</p>
+          <p>
+            Designed &amp; developed by{" "}
+            <span className="text-primary font-medium">Armaan Prakash Ray</span>
+          </p>
         </div>
       </div>
     </footer>
